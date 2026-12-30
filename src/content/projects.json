@@ -1,0 +1,307 @@
+[
+  {
+    "id": "plantguard",
+    "category": "embedded",
+    "featured": true,
+    "visible": true,
+    "period": "2026-07",
+    "teamSize": 5,
+    "title": "PlantGuard",
+    "tags": [
+      "C++",
+      "Arduino",
+      "HD-38",
+      "DS18B20"
+    ],
+    "stack": [
+      "C++",
+      "Arduino",
+      "HD-38",
+      "DS18B20",
+      "LCD 16x2 I2C",
+      "LED RGB",
+      "Relé",
+      "Bluetooth",
+      "Impressão 3D"
+    ],
+    "summary": {
+      "pt": "Sistema que monitora a umidade do solo e a temperatura e aciona a irrigação automaticamente, com alertas visuais e comunicação Bluetooth.",
+      "en": "A system that monitors soil moisture and temperature and triggers irrigation automatically, with visual alerts and Bluetooth communication."
+    },
+    "context": {
+      "pt": "Desenvolvido por uma equipe de cinco estudantes no Trabalho Interdisciplinar I. O escopo cobre plantas em geral; a horta (tomate, alface, cenoura e pimentão) foi o caso de uso inicial. A ideia é basear a irrigação nas condições reais do solo.",
+      "en": "Built by a team of five students for the Trabalho Interdisciplinar I course. The scope covers plants in general; a vegetable garden (tomato, lettuce, carrot and bell pepper) was the initial use case. The goal is to base irrigation on the real condition of the soil."
+    },
+    "decisions": {
+      "pt": [
+        "Leitura simultânea da umidade do solo (HD-38, pela saída analógica, que oferece melhor resolução) e da temperatura (DS18B20).",
+        "Alertas locais: display LCD 16x2 I2C alternando entre umidade e temperatura, e LED RGB que reflete o pior estado entre os dois sensores.",
+        "Irrigação acionada por relé, com a lógica ligada à umidade do solo.",
+        "Comunicação Bluetooth com protocolo simples de comandos de um caractere e mensagens de status para o app.",
+        "Estrutura em caixa impressa em 3D."
+      ],
+      "en": [
+        "Simultaneous reading of soil moisture (HD-38, via the analog output for better resolution) and temperature (DS18B20).",
+        "Local alerts: a 16x2 I2C LCD alternating between moisture and temperature, and an RGB LED that reflects the worst state between the two sensors.",
+        "Irrigation driven by a relay, with the logic tied to soil moisture.",
+        "Bluetooth communication with a simple single-character command protocol and status messages for the app.",
+        "Custom 3D-printed enclosure."
+      ]
+    },
+    "learnings": {
+      "pt": [
+        "Os limiares de umidade precisam ser recalibrados para cada unidade do sensor e para cada tipo de solo.",
+        "Sensores resistivos como o HD-38 se degradam por corrosão; alimentá-lo apenas durante a leitura ajuda a mitigar isso.",
+        "Migrar da biblioteca Adafruit_LiquidCrystal para a LCD-I2C exigiu ajustar construtor, inicialização e ativação explícita do display e da luz de fundo.",
+        "Trabalho em equipe de cinco pessoas integrando hardware, firmware e documentação."
+      ],
+      "en": [
+        "Moisture thresholds must be recalibrated for each sensor unit and soil type.",
+        "Resistive sensors like the HD-38 degrade through corrosion; powering it only during readings helps mitigate this.",
+        "Migrating from the Adafruit_LiquidCrystal library to LCD-I2C meant adjusting the constructor, initialization and explicit display/backlight activation.",
+        "Teamwork across five people, integrating hardware, firmware and documentation."
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/gabrielcarvalhosoa/PlantGuard",
+      "demo": null
+    },
+    "media": {
+      "cover": "assets/img/projects/plantguard-cover.webp",
+      "gallery": [
+        {
+          "src": "assets/img/projects/plantguard-montagem.webp",
+          "alt": {
+            "pt": "Montagem física do PlantGuard com Arduino, sensores e display",
+            "en": "PlantGuard physical build with Arduino, sensors and display"
+          }
+        },
+        {
+          "src": "assets/img/projects/plantguard-diagrama.webp",
+          "alt": {
+            "pt": "Diagrama de blocos do PlantGuard",
+            "en": "PlantGuard block diagram"
+          }
+        }
+      ]
+    },
+    "needsReview": [
+      "period",
+      "decisions",
+      "learnings",
+      "media"
+    ]
+  },
+  {
+    "id": "weekndcar",
+    "category": "web",
+    "featured": true,
+    "visible": true,
+    "period": "2026",
+    "title": "WeekndCar",
+    "tags": [
+      "JavaScript",
+      "Bootstrap 5",
+      "JSON Server",
+      "APIs REST"
+    ],
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap 5",
+      "JSON Server",
+      "Fetch API",
+      "ViaCEP",
+      "Open-Meteo",
+      "Wikipedia API",
+      "Leaflet",
+      "UML"
+    ],
+    "summary": {
+      "pt": "Site de aluguel de carros clássicos e emblemáticos para o fim de semana, com fluxo completo para clientes e agentes e consumo de APIs públicas.",
+      "en": "A weekend rental site for classic and iconic cars, with complete flows for customers and agents and integration with public APIs."
+    },
+    "context": {
+      "pt": "Laboratório 02 de Desenvolvimento de Interfaces Web (PUC Minas). A WeekndCar tem sede em Belo Horizonte e aluga muscle cars, esportivos europeus e conversíveis, com identidade visual retrô dos anos 60 e 70. Diferente do portfólio estático, o sistema é dinâmico.",
+      "en": "Lab 02 of the Web Interface Development course (PUC Minas). WeekndCar is based in Belo Horizonte and rents muscle cars, European sports cars and convertibles, with a retro 60s–70s visual identity. Unlike a static portfolio, the system is dynamic."
+    },
+    "decisions": {
+      "pt": [
+        "Dados em JSON Server (db.json) consumidos via Fetch API.",
+        "Interface com Bootstrap 5, com identidade retrô em creme, vermelho e fonte serifada.",
+        "Três APIs públicas (ViaCEP, Open-Meteo e Wikipedia) e o Leaflet para mapas.",
+        "Fluxos separados para clientes e agentes (empresas e bancos), apoiados em modelagem UML."
+      ],
+      "en": [
+        "Data in JSON Server (db.json) consumed through the Fetch API.",
+        "Bootstrap 5 interface with a retro identity in cream, red and a serif typeface.",
+        "Three public APIs (ViaCEP, Open-Meteo and Wikipedia) plus Leaflet for maps.",
+        "Separate flows for customers and agents (companies and banks), backed by UML modeling."
+      ]
+    },
+    "learnings": {
+      "pt": [
+        "Modelar o sistema em UML antes de implementar ajuda a alinhar fluxos e dados.",
+        "Consumir APIs reais exige tratar estados de carregamento e falha.",
+        "Separar dados (JSON) da interface facilita evoluir o sistema."
+      ],
+      "en": [
+        "Modeling the system in UML before implementing helps align flows and data.",
+        "Consuming real APIs requires handling loading and failure states.",
+        "Separating data (JSON) from the interface makes the system easier to evolve."
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/gabrielcarvalhosoa/WeekndCar",
+      "demo": null
+    },
+    "media": {
+      "cover": "assets/img/projects/weekndcar-cover.webp",
+      "gallery": [
+        {
+          "src": "assets/img/projects/weekndcar-home.webp",
+          "alt": {
+            "pt": "Página inicial do WeekndCar",
+            "en": "WeekndCar home page"
+          }
+        },
+        {
+          "src": "assets/img/projects/weekndcar-catalogo.webp",
+          "alt": {
+            "pt": "Catálogo de carros do WeekndCar",
+            "en": "WeekndCar car catalog"
+          }
+        },
+        {
+          "src": "assets/img/projects/weekndcar-uml.webp",
+          "alt": {
+            "pt": "Recorte do diagrama UML do WeekndCar",
+            "en": "Excerpt of the WeekndCar UML diagram"
+          }
+        }
+      ]
+    },
+    "needsReview": [
+      "period",
+      "learnings",
+      "media"
+    ]
+  },
+  {
+    "id": "portfolio-v1",
+    "category": "web",
+    "featured": false,
+    "visible": true,
+    "period": "2026",
+    "title": "Portfólio v1",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PT/EN"
+    ],
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "EmailJS",
+      "GitHub Pages"
+    ],
+    "summary": {
+      "pt": "Primeiro portfólio bilíngue, em HTML, CSS e JavaScript puros, com linha do tempo, carrossel de projetos e temas claro e escuro.",
+      "en": "My first bilingual portfolio, in plain HTML, CSS and JavaScript, with a timeline, a project carousel and light and dark themes."
+    },
+    "context": {
+      "pt": "Laboratório 01 de Desenvolvimento de Interfaces Web (PUC Minas). Foi o ponto de partida: um site estático para apresentar projetos acadêmicos a recrutadores, e o marco evolutivo que deu origem a este portfólio.",
+      "en": "Lab 01 of the Web Interface Development course (PUC Minas). It was the starting point: a static site to present academic projects to recruiters, and the milestone that led to this portfolio."
+    },
+    "decisions": {
+      "pt": [
+        "Troca de idioma PT/EN aplicada ao site inteiro.",
+        "Temas claro e escuro com alternância no cabeçalho.",
+        "Projetos em linha do tempo e em carrossel.",
+        "Formulário de contato com envio de e-mail via EmailJS."
+      ],
+      "en": [
+        "PT/EN language switch applied to the whole site.",
+        "Light and dark themes toggled from the header.",
+        "Projects shown in a timeline and a carousel.",
+        "Contact form sending email through EmailJS."
+      ]
+    },
+    "learnings": {
+      "pt": [
+        "Primeiro contato com internacionalização, temas e carrossel em JavaScript puro.",
+        "Entregar em etapas (planejamento, funcionalidades e publicação) reduz retrabalho."
+      ],
+      "en": [
+        "First hands-on experience with internationalization, theming and a carousel in plain JavaScript.",
+        "Delivering in stages (planning, features and publishing) reduces rework."
+      ]
+    },
+    "links": {
+      "repo": "https://github.com/gabrielcarvalhosoa/gabrielcarvalhosoa.github.io",
+      "demo": "https://gabrielcarvalhosoa.github.io"
+    },
+    "media": {
+      "cover": "assets/img/projects/portfolio-v1-cover.webp",
+      "gallery": [
+        {
+          "src": "assets/img/projects/portfolio-v1-dark.webp",
+          "alt": {
+            "pt": "Portfólio v1 no tema escuro",
+            "en": "Portfolio v1 in the dark theme"
+          }
+        },
+        {
+          "src": "assets/img/projects/portfolio-v1-light.webp",
+          "alt": {
+            "pt": "Portfólio v1 no tema claro",
+            "en": "Portfolio v1 in the light theme"
+          }
+        }
+      ]
+    },
+    "needsReview": [
+      "period",
+      "learnings",
+      "media"
+    ]
+  },
+  {
+    "id": "next-core",
+    "category": "core",
+    "featured": false,
+    "visible": false,
+    "period": null,
+    "title": "Novos projetos (C/C++/Java)",
+    "tags": [],
+    "stack": [],
+    "summary": {
+      "pt": "Espaço reservado para próximos projetos de estruturas de dados, POO em Java ou sistemas em C/C++.",
+      "en": "Reserved slot for upcoming data structures, Java OOP or C/C++ systems projects."
+    },
+    "context": {
+      "pt": "",
+      "en": ""
+    },
+    "decisions": {
+      "pt": [],
+      "en": []
+    },
+    "learnings": {
+      "pt": [],
+      "en": []
+    },
+    "links": {
+      "repo": null,
+      "demo": null
+    },
+    "media": {
+      "cover": null,
+      "gallery": []
+    },
+    "needsReview": []
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "puc-minas",
+    "type": "degree",
+    "title": {
+      "pt": "Bacharelado em Ciência da Computação",
+      "en": "B.Sc. in Computer Science"
+    },
+    "organization": "PUC Minas",
+    "location": "Belo Horizonte, MG",
+    "start": "2026-02",
+    "end": "2029-12",
+    "current": true,
+    "description": {
+      "pt": "Graduação em andamento, com foco em algoritmos e estruturas de dados, desenvolvimento web e engenharia de software.",
+      "en": "Ongoing degree, focused on algorithms and data structures, web development and software engineering."
+    },
+    "needsReview": [
+      "description"
+    ]
+  },
+  {
+    "id": "copilot-dev-days",
+    "type": "event",
+    "title": {
+      "pt": "GitHub Copilot Dev Days",
+      "en": "GitHub Copilot Dev Days"
+    },
+    "organization": "GitHub",
+    "date": null,
+    "description": null,
+    "needsReview": [
+      "date"
+    ]
+  },
+  {
+    "id": "aws-cloud-clubs",
+    "type": "event",
+    "title": {
+      "pt": "AWS Cloud Clubs: Arquitetura em Nuvem",
+      "en": "AWS Cloud Clubs: Cloud Architecture"
+    },
+    "organization": "AWS Cloud Clubs",
+    "date": null,
+    "description": null,
+    "needsReview": [
+      "date"
+    ]
+  },
+  {
+    "id": "soft-skills-comunicacao",
+    "type": "certificate",
+    "title": {
+      "pt": "Oficinas de Soft Skills em Comunicação (rodadas 1, 2 e 3)",
+      "en": "Soft Skills Workshop in Communication (Rounds 1, 2 and 3)"
+    },
+    "organization": null,
+    "date": "2026.1",
+    "description": null,
+    "needsReview": [
+      "organization",
+      "rounds"
+    ]
+  }
+]
