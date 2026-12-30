@@ -1,0 +1,40 @@
+{
+  "name": "Gabriel Carvalho Soares",
+  "monogram": {
+    "text": "GCS",
+    "suffix": ".dev"
+  },
+  "domain": "gabrielcarvalhosoa.dev",
+  "url": "https://gabrielcarvalhosoa.dev",
+  "email": "gabrielcarvalhosoa@gmail.com",
+  "github": {
+    "user": "gabrielcarvalhosoa",
+    "url": "https://github.com/gabrielcarvalhosoa"
+  },
+  "linkedin": "https://www.linkedin.com/in/gabrielcarvalhosoa",
+  "location": {
+    "city": "Belo Horizonte",
+    "region": "MG",
+    "country": "BR",
+    "lat": -19.9167,
+    "lon": -43.9345,
+    "timezone": "America/Sao_Paulo"
+  },
+  "cv": {
+    "pt": "/cv/Gabriel-Carvalho-Soares-CV-pt.pdf",
+    "en": "/cv/Gabriel-Carvalho-Soares-CV-en.pdf"
+  },
+  "defaultLang": "pt",
+  "supportedLangs": [
+    "pt",
+    "en"
+  ],
+  "sections": [
+    "about",
+    "projects",
+    "skills",
+    "github",
+    "education",
+    "contact"
+  ]
+}

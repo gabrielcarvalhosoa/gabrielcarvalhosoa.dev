@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "title": "Gabriel Carvalho Soares — Ciência da Computação | Desenvolvedor",
+    "description": "Portfólio de Gabriel Carvalho Soares, estudante de Ciência da Computação na PUC Minas. Projetos em C, C++, Java, sistemas embarcados com Arduino e desenvolvimento web."
+  },
+  "nav": {
+    "label": "Navegação principal",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "skills": "Habilidades",
+    "education": "Formação",
+    "contact": "Contato",
+    "cv": "Currículo"
+  },
+  "controls": {
+    "skipToContent": "Pular para o conteúdo",
+    "languageToggle": "Alternar idioma",
+    "themeToLight": "Mudar para o tema claro",
+    "themeToDark": "Mudar para o tema escuro"
+  },
+  "hero": {
+    "status": "Aberto a oportunidades de estágio • Belo Horizonte",
+    "title": "Do hardware à interface, resolvo problemas com código.",
+    "subtitle": "Estudante de Ciência da Computação na PUC Minas, com base sólida em C, C++ e Java, sistemas embarcados e desenvolvimento web.",
+    "ctaProjects": "Explorar projetos",
+    "ctaCv": "Baixar currículo",
+    "ctaContact": "Entrar em contato"
+  },
+  "about": {
+    "title": "Sobre",
+    "photoAlt": "Retrato de Gabriel Carvalho Soares",
+    "bio": [
+      "Sou estudante de Ciência da Computação na PUC Minas (2026–2029), em Belo Horizonte, e gosto de resolver problemas em diferentes camadas do software.",
+      "Minha base está em C, C++ e Java, e tenho experiência prática com sistemas embarcados em Arduino. Em paralelo, venho aprimorando o desenvolvimento front-end, construindo interfaces web que consomem APIs reais.",
+      "Estou em busca de uma oportunidade de estágio para aprender com times de engenharia e entregar com clareza."
+    ],
+    "focusTitle": "Foco atual",
+    "focus": "Algoritmos e estruturas de dados em C/C++, programação competitiva e desenvolvimento web (front-end e APIs).",
+    "languagesTitle": "Idiomas",
+    "languages": [
+      {
+        "name": "Português",
+        "level": "Nativo"
+      },
+      {
+        "name": "Inglês",
+        "level": "Full Professional"
+      }
+    ],
+    "liveCard": {
+      "title": "Belo Horizonte, agora",
+      "mapLabel": "Mapa de Belo Horizonte, MG",
+      "localTime": "Hora local",
+      "temperature": "Temperatura",
+      "fallback": "Dados ao vivo indisponíveis no momento."
+    }
+  },
+  "projects": {
+    "title": "Projetos",
+    "intro": "Uma seleção de trabalhos acadêmicos e pessoais, do hardware à web.",
+    "filterLabel": "Filtrar projetos por categoria",
+    "filters": {
+      "all": "Todos",
+      "web": "Web & APIs",
+      "embedded": "Embarcados",
+      "core": "Core / C, C++, Java"
+    },
+    "openDetails": "Ver detalhes",
+    "empty": "Nenhum projeto nesta categoria ainda.",
+    "modal": {
+      "context": "Contexto e problema",
+      "decisions": "Decisões de arquitetura",
+      "stack": "Tecnologias",
+      "learnings": "Principais aprendizados",
+      "gallery": "Galeria",
+      "repo": "Ver repositório",
+      "demo": "Ver demonstração",
+      "close": "Fechar"
+    }
+  },
+  "skills": {
+    "title": "Habilidades",
+    "intro": "Sem barras de porcentagem: cada bloco mostra onde a competência foi aplicada.",
+    "groups": [
+      {
+        "id": "core",
+        "title": "Linguagens core",
+        "items": [
+          "C",
+          "C++",
+          "Java"
+        ],
+        "context": "Algoritmos e estruturas de dados, programação competitiva, exercícios da graduação e o firmware do PlantGuard."
+      },
+      {
+        "id": "web",
+        "title": "Front-end & APIs",
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "JSON",
+          "Bootstrap",
+          "REST/Fetch API"
+        ],
+        "context": "WeekndCar e o primeiro portfólio, com consumo de APIs públicas e dados em JSON."
+      },
+      {
+        "id": "embedded",
+        "title": "Sistemas embarcados",
+        "items": [
+          "Arduino",
+          "Sensores",
+          "Bluetooth"
+        ],
+        "context": "PlantGuard: leitura de sensores, alertas em LCD/LED e irrigação automática."
+      },
+      {
+        "id": "fundamentals",
+        "title": "Fundamentos de Computação",
+        "items": [
+          "Algoritmos",
+          "Estruturas de Dados",
+          "UML"
+        ],
+        "context": "Disciplinas de algoritmos e estruturas de dados e modelagem UML do WeekndCar."
+      },
+      {
+        "id": "tools",
+        "title": "Ferramentas",
+        "items": [
+          "Git",
+          "GitHub",
+          "VS Code"
+        ],
+        "context": "Versionamento e publicação de todos os projetos."
+      }
+    ]
+  },
+  "github": {
+    "title": "Atividade no GitHub",
+    "repos": "Repositórios públicos",
+    "languages": "Linguagens mais usadas",
+    "recent": "Atualizados recentemente",
+    "viewProfile": "Ver perfil no GitHub",
+    "fallbackNote": "Exibindo dados salvos; a atualização ao vivo não está disponível agora."
+  },
+  "education": {
+    "title": "Formação, eventos e certificações",
+    "current": "Em andamento"
+  },
+  "contact": {
+    "title": "Contato",
+    "lead": "Quer conversar sobre uma vaga de estágio, um projeto ou uma ideia? Escreva por aqui ou use os links ao lado.",
+    "copyEmail": "Copiar e-mail",
+    "copied": "E-mail copiado",
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "message": "Mensagem",
+      "send": "Enviar mensagem",
+      "sending": "Enviando…",
+      "success": "Mensagem enviada. Obrigado pelo contato!",
+      "error": "Não foi possível enviar agora. Tente novamente ou escreva diretamente para o e-mail abaixo.",
+      "mailtoFallback": "Enviar por e-mail",
+      "errors": {
+        "nameRequired": "Informe seu nome.",
+        "emailInvalid": "Informe um e-mail válido.",
+        "messageShort": "Escreva uma mensagem com pelo menos 10 caracteres."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© {year} Gabriel Carvalho Soares",
+    "built": "Feito com HTML, CSS e JavaScript.",
+    "notes": "Notas e artigos — em breve",
+    "backToTop": "Voltar ao topo"
+  },
+  "states": {
+    "loading": "Carregando…",
+    "unavailable": "Indisponível no momento"
+  }
+}

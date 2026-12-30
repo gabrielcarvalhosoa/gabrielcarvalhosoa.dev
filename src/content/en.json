@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "title": "Gabriel Carvalho Soares — Computer Science | Developer",
+    "description": "Portfolio of Gabriel Carvalho Soares, Computer Science student at PUC Minas. Projects in C, C++, Java, Arduino embedded systems and web development."
+  },
+  "nav": {
+    "label": "Main navigation",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Education",
+    "contact": "Contact",
+    "cv": "Résumé"
+  },
+  "controls": {
+    "skipToContent": "Skip to content",
+    "languageToggle": "Switch language",
+    "themeToLight": "Switch to light theme",
+    "themeToDark": "Switch to dark theme"
+  },
+  "hero": {
+    "status": "Open to internship opportunities • Belo Horizonte, Brazil",
+    "title": "From hardware to interface, I solve problems with code.",
+    "subtitle": "Computer Science student at PUC Minas with a solid foundation in C, C++ and Java, embedded systems and web development.",
+    "ctaProjects": "Explore projects",
+    "ctaCv": "Download résumé",
+    "ctaContact": "Get in touch"
+  },
+  "about": {
+    "title": "About",
+    "photoAlt": "Portrait of Gabriel Carvalho Soares",
+    "bio": [
+      "I'm a Computer Science student at PUC Minas (2026–2029) in Belo Horizonte, Brazil, and I enjoy solving problems across different layers of software.",
+      "My foundation is in C, C++ and Java, and I have hands-on experience with embedded systems on Arduino. In parallel, I've been improving my front-end skills by building web interfaces that consume real APIs.",
+      "I'm looking for an internship to learn from engineering teams and deliver with clarity."
+    ],
+    "focusTitle": "Current focus",
+    "focus": "Algorithms and data structures in C/C++, competitive programming and web development (front-end and APIs).",
+    "languagesTitle": "Languages",
+    "languages": [
+      {
+        "name": "Portuguese",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Full Professional"
+      }
+    ],
+    "liveCard": {
+      "title": "Belo Horizonte, right now",
+      "mapLabel": "Map of Belo Horizonte, Brazil",
+      "localTime": "Local time",
+      "temperature": "Temperature",
+      "fallback": "Live data is unavailable at the moment."
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "A selection of academic and personal work, from hardware to the web.",
+    "filterLabel": "Filter projects by category",
+    "filters": {
+      "all": "All",
+      "web": "Web & APIs",
+      "embedded": "Embedded",
+      "core": "Core / C, C++, Java"
+    },
+    "openDetails": "View details",
+    "empty": "No projects in this category yet.",
+    "modal": {
+      "context": "Context and problem",
+      "decisions": "Architecture decisions",
+      "stack": "Technologies",
+      "learnings": "Key takeaways",
+      "gallery": "Gallery",
+      "repo": "View repository",
+      "demo": "View live demo",
+      "close": "Close"
+    }
+  },
+  "skills": {
+    "title": "Skills",
+    "intro": "No percentage bars: each block shows where the skill was applied.",
+    "groups": [
+      {
+        "id": "core",
+        "title": "Core languages",
+        "items": [
+          "C",
+          "C++",
+          "Java"
+        ],
+        "context": "Algorithms and data structures, competitive programming, coursework exercises and the PlantGuard firmware."
+      },
+      {
+        "id": "web",
+        "title": "Front-end & APIs",
+        "items": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "JSON",
+          "Bootstrap",
+          "REST/Fetch API"
+        ],
+        "context": "WeekndCar and my first portfolio, consuming public APIs and JSON data."
+      },
+      {
+        "id": "embedded",
+        "title": "Embedded systems",
+        "items": [
+          "Arduino",
+          "Sensors",
+          "Bluetooth"
+        ],
+        "context": "PlantGuard: sensor reading, LCD/LED alerts and automatic irrigation."
+      },
+      {
+        "id": "fundamentals",
+        "title": "Computer Science fundamentals",
+        "items": [
+          "Algorithms",
+          "Data Structures",
+          "UML"
+        ],
+        "context": "Algorithms and data structures coursework and the UML modeling of WeekndCar."
+      },
+      {
+        "id": "tools",
+        "title": "Tools",
+        "items": [
+          "Git",
+          "GitHub",
+          "VS Code"
+        ],
+        "context": "Version control and publishing for every project."
+      }
+    ]
+  },
+  "github": {
+    "title": "GitHub activity",
+    "repos": "Public repositories",
+    "languages": "Most used languages",
+    "recent": "Recently updated",
+    "viewProfile": "View GitHub profile",
+    "fallbackNote": "Showing saved data; live updates aren't available right now."
+  },
+  "education": {
+    "title": "Education, events and certifications",
+    "current": "In progress"
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Want to talk about an internship, a project or an idea? Write here or use the links beside.",
+    "copyEmail": "Copy email",
+    "copied": "Email copied",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending…",
+      "success": "Message sent. Thanks for reaching out!",
+      "error": "Couldn't send right now. Please try again or write directly to the email below.",
+      "mailtoFallback": "Send by email",
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "emailInvalid": "Please enter a valid email.",
+        "messageShort": "Please write a message of at least 10 characters."
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© {year} Gabriel Carvalho Soares",
+    "built": "Built with HTML, CSS and JavaScript.",
+    "notes": "Notes and articles — coming soon",
+    "backToTop": "Back to top"
+  },
+  "states": {
+    "loading": "Loading…",
+    "unavailable": "Currently unavailable"
+  }
+}
