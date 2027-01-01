@@ -27,11 +27,9 @@
       "en": "GitHub Copilot Dev Days"
     },
     "organization": "GitHub",
-    "date": null,
+    "date": "2026-05-15",
     "description": null,
-    "needsReview": [
-      "date"
-    ]
+    "needsReview": []
   },
   {
     "id": "aws-cloud-clubs",
@@ -41,11 +39,9 @@
       "en": "AWS Cloud Clubs: Cloud Architecture"
     },
     "organization": "AWS Cloud Clubs",
-    "date": null,
+    "date": "2026-04-11",
     "description": null,
-    "needsReview": [
-      "date"
-    ]
+    "needsReview": []
   },
   {
     "id": "soft-skills-comunicacao",
@@ -54,12 +50,9 @@
       "pt": "Oficinas de Soft Skills em Comunicação (rodadas 1, 2 e 3)",
       "en": "Soft Skills Workshop in Communication (Rounds 1, 2 and 3)"
     },
-    "organization": null,
+    "organization": "PUC Minas",
     "date": "2026.1",
     "description": null,
-    "needsReview": [
-      "organization",
-      "rounds"
-    ]
+    "needsReview": []
   }
 ]

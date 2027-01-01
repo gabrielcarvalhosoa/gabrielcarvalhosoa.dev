@@ -1,10 +1,119 @@
 [
   {
+    "id": "medifind",
+    "category": "web",
+    "featured": true,
+    "visible": true,
+    "period": {
+      "start": "2026-08",
+      "end": "2026-12"
+    },
+    "teamSize": 4,
+    "title": "MediFind",
+    "tags": [
+      "JavaScript",
+      "Node.js",
+      "JSON Server",
+      "Bootstrap"
+    ],
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "Node.js",
+      "JSON Server",
+      "Leaflet",
+      "Figma",
+      "Render"
+    ],
+    "summary": {
+      "pt": "Aplicação web responsiva para buscar, comparar e agendar consultas médicas, com fluxos para pacientes e médicos e avaliação pós-consulta.",
+      "en": "A responsive web application to search, compare and book medical appointments, with flows for patients and doctors and post-appointment reviews."
+    },
+    "context": {
+      "pt": "Desenvolvido em equipe de quatro estudantes na disciplina Trabalho Interdisciplinar: Aplicações Web (PUC Minas, 2026/2), com Design Thinking na fase de estratégia e Kanban em três sprints de implementação. O projeto se alinha à ODS 3 (Saúde e Bem-Estar) e parte de um problema real: encontrar um médico adequado e marcar consulta costuma ser demorado e inseguro quando as informações estão dispersas.",
+      "en": "Built by a team of four students for the Interdisciplinary Project: Web Applications course (PUC Minas, 2026/2), using Design Thinking in the strategy phase and Kanban across three implementation sprints. The project is aligned with SDG 3 (Good Health and Well-Being) and starts from a real problem: finding the right doctor and booking an appointment is often slow and uncertain when information is scattered."
+    },
+    "decisions": {
+      "pt": [
+        "Busca de médicos por especialidade, plano de saúde, cidade e bairro, com perfil profissional e avaliações por pontualidade, consulta humanista e confiabilidade.",
+        "Agendamento com escolha de local, data e horário livre, para o próprio paciente ou para um dependente; um horário cancelado volta a ficar disponível.",
+        "Avaliação liberada somente depois que a consulta é marcada como realizada, uma única vez por atendimento.",
+        "Fluxos separados para pacientes e médicos, incluindo cadastro, edição de perfil, especialidades, planos aceitos, locais de atendimento e disponibilidades.",
+        "Um único serviço Node.js entrega o front-end e a API REST do JSON Server na mesma porta, publicado no Render; mapas dos locais de atendimento com Leaflet."
+      ],
+      "en": [
+        "Doctor search by specialty, health plan, city and neighborhood, with professional profiles and reviews for punctuality, humane care and reliability.",
+        "Booking with location, date and free time slot, for the patient or a dependent; a canceled slot becomes available again.",
+        "Reviews are only enabled after the appointment is marked as completed, once per appointment.",
+        "Separate flows for patients and doctors, including sign-up, profile editing, specialties, accepted health plans, care locations and availability.",
+        "A single Node.js service delivers the front-end and the JSON Server REST API on the same port, deployed on Render; care-location maps with Leaflet."
+      ]
+    },
+    "learnings": {
+      "pt": [
+        "Percorrer todo o ciclo, da descoberta (entrevistas, personas e Matriz CSD) até a implementação em sprints com Kanban.",
+        "Modelar relações N:M e regras de horário ocupado sobre uma API REST simples.",
+        "Publicar um serviço Node.js no Render e lidar com os limites do plano gratuito (hibernação e disco temporário).",
+        "Dividir módulos e versionar o trabalho em equipe no GitHub."
+      ],
+      "en": [
+        "Going through the whole cycle, from discovery (interviews, personas and CSD matrix) to sprint-based implementation with Kanban.",
+        "Modeling many-to-many relations and booked-slot rules on top of a simple REST API.",
+        "Deploying a Node.js service on Render and dealing with free-tier limits (sleep mode and temporary disk).",
+        "Splitting modules and versioning teamwork on GitHub."
+      ]
+    },
+    "myContribution": null,
+    "links": {
+      "repo": null,
+      "repoPrivate": true,
+      "demo": "https://medifind-onrl.onrender.com/",
+      "video": null
+    },
+    "media": {
+      "cover": "assets/img/projects/medifind-login.webp",
+      "gallery": [
+        {
+          "src": "assets/img/projects/medifind-login.webp",
+          "alt": {
+            "pt": "Tela de login do MediFind com escolha entre paciente e médico",
+            "en": "MediFind login screen with patient or doctor selection"
+          }
+        },
+        {
+          "src": "assets/img/projects/medifind-agenda.webp",
+          "alt": {
+            "pt": "Agenda do médico no MediFind",
+            "en": "Doctor's schedule in MediFind"
+          }
+        },
+        {
+          "src": "assets/img/projects/medifind-avaliacao.webp",
+          "alt": {
+            "pt": "Tela de avaliação pós-consulta no MediFind",
+            "en": "Post-appointment review screen in MediFind"
+          }
+        }
+      ]
+    },
+    "needsReview": [
+      "period",
+      "myContribution",
+      "video",
+      "teamSize"
+    ]
+  },
+  {
     "id": "plantguard",
     "category": "embedded",
     "featured": true,
     "visible": true,
-    "period": "2026-07",
+    "period": {
+      "start": "2026-04",
+      "end": "2026-07"
+    },
     "teamSize": 5,
     "title": "PlantGuard",
     "tags": [
@@ -21,8 +130,7 @@
       "LCD 16x2 I2C",
       "LED RGB",
       "Relé",
-      "Bluetooth",
-      "Impressão 3D"
+      "Bluetooth"
     ],
     "summary": {
       "pt": "Sistema que monitora a umidade do solo e a temperatura e aciona a irrigação automaticamente, com alertas visuais e comunicação Bluetooth.",
@@ -37,15 +145,13 @@
         "Leitura simultânea da umidade do solo (HD-38, pela saída analógica, que oferece melhor resolução) e da temperatura (DS18B20).",
         "Alertas locais: display LCD 16x2 I2C alternando entre umidade e temperatura, e LED RGB que reflete o pior estado entre os dois sensores.",
         "Irrigação acionada por relé, com a lógica ligada à umidade do solo.",
-        "Comunicação Bluetooth com protocolo simples de comandos de um caractere e mensagens de status para o app.",
-        "Estrutura em caixa impressa em 3D."
+        "Comunicação Bluetooth com protocolo simples de comandos de um caractere e mensagens de status para o app."
       ],
       "en": [
         "Simultaneous reading of soil moisture (HD-38, via the analog output for better resolution) and temperature (DS18B20).",
         "Local alerts: a 16x2 I2C LCD alternating between moisture and temperature, and an RGB LED that reflects the worst state between the two sensors.",
         "Irrigation driven by a relay, with the logic tied to soil moisture.",
-        "Bluetooth communication with a simple single-character command protocol and status messages for the app.",
-        "Custom 3D-printed enclosure."
+        "Bluetooth communication with a simple single-character command protocol and status messages for the app."
       ]
     },
     "learnings": {
@@ -86,9 +192,6 @@
       ]
     },
     "needsReview": [
-      "period",
-      "decisions",
-      "learnings",
       "media"
     ]
   },
@@ -97,7 +200,10 @@
     "category": "web",
     "featured": true,
     "visible": true,
-    "period": "2026",
+    "period": {
+      "start": "2026-11",
+      "end": "2026-11"
+    },
     "title": "WeekndCar",
     "tags": [
       "JavaScript",
@@ -123,8 +229,8 @@
       "en": "A weekend rental site for classic and iconic cars, with complete flows for customers and agents and integration with public APIs."
     },
     "context": {
-      "pt": "Laboratório 02 de Desenvolvimento de Interfaces Web (PUC Minas). A WeekndCar tem sede em Belo Horizonte e aluga muscle cars, esportivos europeus e conversíveis, com identidade visual retrô dos anos 60 e 70. Diferente do portfólio estático, o sistema é dinâmico.",
-      "en": "Lab 02 of the Web Interface Development course (PUC Minas). WeekndCar is based in Belo Horizonte and rents muscle cars, European sports cars and convertibles, with a retro 60s–70s visual identity. Unlike a static portfolio, the system is dynamic."
+      "pt": "Atividade de Laboratório 02 de Desenvolvimento de Interfaces Web (PUC Minas). A WeekndCar tem sede em Belo Horizonte e aluga muscle cars, esportivos europeus e conversíveis, com identidade visual retrô dos anos 60 e 70. Diferente do portfólio estático, o sistema é dinâmico.",
+      "en": "Lab 02 assignment of the Web Interface Development course (PUC Minas). WeekndCar is based in Belo Horizonte and rents muscle cars, European sports cars and convertibles, with a retro 60s–70s visual identity. Unlike a static portfolio, the system is dynamic."
     },
     "decisions": {
       "pt": [
@@ -183,8 +289,6 @@
       ]
     },
     "needsReview": [
-      "period",
-      "learnings",
       "media"
     ]
   },
@@ -193,7 +297,10 @@
     "category": "web",
     "featured": false,
     "visible": true,
-    "period": "2026",
+    "period": {
+      "start": "2026-10",
+      "end": "2026-10"
+    },
     "title": "Portfólio v1",
     "tags": [
       "HTML",
@@ -213,8 +320,8 @@
       "en": "My first bilingual portfolio, in plain HTML, CSS and JavaScript, with a timeline, a project carousel and light and dark themes."
     },
     "context": {
-      "pt": "Laboratório 01 de Desenvolvimento de Interfaces Web (PUC Minas). Foi o ponto de partida: um site estático para apresentar projetos acadêmicos a recrutadores, e o marco evolutivo que deu origem a este portfólio.",
-      "en": "Lab 01 of the Web Interface Development course (PUC Minas). It was the starting point: a static site to present academic projects to recruiters, and the milestone that led to this portfolio."
+      "pt": "Atividade de Laboratório 01 de Desenvolvimento de Interfaces Web (PUC Minas). Foi o ponto de partida: um site estático para apresentar projetos acadêmicos a recrutadores, e o marco evolutivo que deu origem a este portfólio.",
+      "en": "Lab 01 assignment of the Web Interface Development course (PUC Minas). It was the starting point: a static site to present academic projects to recruiters, and the milestone that led to this portfolio."
     },
     "decisions": {
       "pt": [
@@ -264,8 +371,6 @@
       ]
     },
     "needsReview": [
-      "period",
-      "learnings",
       "media"
     ]
   },
