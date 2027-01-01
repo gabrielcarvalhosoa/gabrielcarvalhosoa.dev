@@ -35,7 +35,7 @@
       "I'm looking for an internship to learn from engineering teams and deliver with clarity."
     ],
     "focusTitle": "Current focus",
-    "focus": "Algorithms and data structures in C/C++, competitive programming and web development (front-end and APIs).",
+    "focus": "Algorithms and data structures in Java and C/C++, competitive programming and web development (front-end and APIs).",
     "languagesTitle": "Languages",
     "languages": [
       {
@@ -44,7 +44,7 @@
       },
       {
         "name": "English",
-        "level": "Full Professional"
+        "level": "Professional Working"
       }
     ],
     "liveCard": {
@@ -75,7 +75,12 @@
       "gallery": "Gallery",
       "repo": "View repository",
       "demo": "View live demo",
-      "close": "Close"
+      "close": "Close",
+      "contribution": "My contribution",
+      "repoPrivate": "Private repository (academic project)",
+      "video": "Watch the pitch video",
+      "demoNote": "The first load can take up to a minute: free hosting goes to sleep after a while without visits.",
+      "team": "Team project"
     }
   },
   "skills": {

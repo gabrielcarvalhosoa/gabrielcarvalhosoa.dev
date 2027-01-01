@@ -35,7 +35,7 @@
       "Estou em busca de uma oportunidade de estágio para aprender com times de engenharia e entregar com clareza."
     ],
     "focusTitle": "Foco atual",
-    "focus": "Algoritmos e estruturas de dados em C/C++, programação competitiva e desenvolvimento web (front-end e APIs).",
+    "focus": "Algoritmos e estruturas de dados em Java e C/C++, programação competitiva e desenvolvimento web (front-end e APIs).",
     "languagesTitle": "Idiomas",
     "languages": [
       {
@@ -44,7 +44,7 @@
       },
       {
         "name": "Inglês",
-        "level": "Full Professional"
+        "level": "Professional Working"
       }
     ],
     "liveCard": {
@@ -75,7 +75,12 @@
       "gallery": "Galeria",
       "repo": "Ver repositório",
       "demo": "Ver demonstração",
-      "close": "Fechar"
+      "close": "Fechar",
+      "contribution": "Minha contribuição",
+      "repoPrivate": "Repositório privado (projeto acadêmico)",
+      "video": "Assistir ao vídeo de pitch",
+      "demoNote": "A primeira abertura pode levar até 1 minuto: a hospedagem gratuita hiberna após um tempo sem acessos.",
+      "team": "Projeto em equipe"
     }
   },
   "skills": {
